@@ -1,0 +1,86 @@
+/* Task Reminder details */
+
+.top{
+    position: relative;
+    top:140px;
+}
+
+h2{
+    text-align: center;
+}
+
+form{
+    border:1px solid black;
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    box-sizing: border-box;
+    position: relative;
+    left:480px;
+    font-size: 19px;
+    border-radius: 5px;
+    height: 370px;
+    background-color: #ffc2c7;
+}
+
+#addremain
+{
+   position: relative;
+   top:20px;
+   left:17px;
+   width: 90%;
+   border-radius: 5px;
+}
+
+form input{
+    /* margin:15px; */
+    padding: 10px;
+    font-size: 18px;
+    width: 85%;
+    margin-left: 27px;
+    border-radius: 5px;
+}
+form label{
+    padding: 15px;
+    padding-left: 30px;
+
+  
+}
+
+#btn{
+    position: relative;
+    top:-55px;
+    left:20px;
+    width: 200px;
+    cursor: pointer;
+    padding: 20px 20px;
+}
+
+#btn a{
+    text-decoration: none;
+    color: white;
+    text-align: center;
+    position: relative;
+    top:-14px;
+    font-size: 18px;
+}
+
+#btn:focus{
+    background:linear-gradient(135deg,#000000,#f41f4e) ;
+}
+
+.navigate{
+    background:linear-gradient(to left,#000000,#f41f4e);
+    border-radius: 5px;
+    position: relative;
+    left:1300px;
+    top:20px;
+    cursor: pointer;
+}
+
+.navigate a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-family: cursive;
+}

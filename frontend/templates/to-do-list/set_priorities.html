@@ -1,0 +1,91 @@
+{% extends 'to-do-list/nav_bar.html' %}
+<!-- {% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Priorities</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body> -->
+    {% block mid-content %}
+
+    <div class="navigations">
+        <div class="first-nav">
+            <div class="vertical"></div>
+            <div class="navbox"><a href="{% url 'manage_tasks' %}">Manage Tasks</a></div>
+        </div>
+        <div class="second-nav">
+            <div class="vertical"></div>
+            <div class="navbox"><a href="{% url 'reminders' %}">Reminder</a></div>
+        </div>
+        <div class="third-nav">
+            <div class="vertical"></div>
+            <div class="navbox"><a href="{% url 'assign_category' %}">Categorize task</a></div>
+        </div>
+    </div>
+
+    <h1>Task Priorities</h1>
+    
+    <ul>  
+        <table  id="taskarea">
+            <thead>
+                <th>Task</th>
+                <th>Priority</th>
+            </thead>
+            <tbody>
+                {% for task in tasks %}
+                <tr>
+                    <td>
+                        <li>{{ task.name }}</li>
+                    </td>
+                    <td>{{ task.priority }}</td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="2">No tasks available!</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+   
+        <li>
+            <form method="POST" action="" id="priorityForm">
+                {% csrf_token %}
+                
+                <select name="task" id="task" required onchange="updateFormAction()">
+                    <option value="">Select task</option>
+                    {% for task in tasks %}
+                    <option value="{{ task.id }}">{{ task.name }}</option>
+                    {% endfor %}
+                </select>
+                
+                <select name="priority" id="priority" required>
+                    <option value="">Choose Priority</option>
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select>
+                <button type="submit" id="setbtn">Set Priority</button>
+            </form>
+        </li>
+      
+    </ul>
+    <!-- <button  id="reminder"><a href="">Set Reminder &rarr;</a></button> -->
+    
+    <script>
+        function updateFormAction() {
+            var taskSelect = document.getElementById('task');
+            var form = document.getElementById('priorityForm');
+            var selectedTaskId = taskSelect.value;
+            if (selectedTaskId) {
+                form.action = "/update_priority/" + selectedTaskId + "/";
+            } else {
+                form.action = "";
+            }
+        }
+    </script>
+    {% endblock %}
+<!-- </body>
+</html> -->

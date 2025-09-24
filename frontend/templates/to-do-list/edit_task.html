@@ -1,0 +1,40 @@
+{% extends 'to-do-list/nav_bar.html' %}
+<!-- {% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Task</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body> -->
+    {% block mid-content %}
+    <div class="top">
+    <h2>Edit Task</h2>
+    <form method="POST" class="remainform">
+        {% csrf_token %}
+        <label for="task_name">Task name:</label>
+        <input type="text" name="task_name" value="{{ task.name }}" required>
+        <label for="task_description">Task description:</label>
+        <textarea name="task_description" required>{{ task.description }}</textarea>
+
+        <!-- 2-05-2025 updated -->
+        <label for="recurrence" id="labil">Recurrence:</label>
+        <select name="recurrence" id="etask">
+            <option value="None" {% if task.recurrence == "None" %}selected{% endif %}>None</option>
+            <option value="Daily" {% if task.recurrence == "Daily" %}selected{% endif %}>Daily</option>
+            <option value="Monthly" {% if task.recurrence == "Monthly" %}selected{% endif %}>Monthly</option>
+            <option value="Yearly" {% if task.recurrence == "Yearly" %}selected{% endif %}>Yearly</option>
+        </select>
+        
+        <label id="labelpos" for="is_completed">Mark as Completed:</label>
+        <input id="must" type="checkbox" name="is_completed" {% if task.is_completed %}checked{% endif %}>
+        
+        <button id="editbtn1" type="submit">Update Task</button>
+    </form>
+</div>
+{% endblock %}
+<!-- </body>
+</html> -->

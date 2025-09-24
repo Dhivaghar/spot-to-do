@@ -1,0 +1,46 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="{% static 'css/login.css' %}">
+</head>
+<body>
+    <h2>Sign Up for To-Do List App</h2>
+    <form action="" method="POST">
+        {% csrf_token %}
+        <div class="container">
+            <label for="firstname">Name:</label>
+            <input type="text" id="firstname" name="firstname" required>
+        </div>
+
+        <div class="container">
+            <label for="username">Email:</label>
+            <input type="email" id="username" name="username" required>
+        </div>
+        
+        <!-- <div class="container">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </div> -->
+
+        <p>{{error}}</p>
+
+        <div class="container">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+
+        <input type="submit" class="btn" value="Signup">
+        
+        <div class="container">
+            <p>Already have an account? <a href="{% url 'login_page' %}">Login here</a></p>
+        </div>
+        
+    </form>
+
+</body>
+</html>

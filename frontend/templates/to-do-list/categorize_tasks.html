@@ -1,0 +1,40 @@
+ {% extends 'to-do-list/nav_bar.html' %}
+    {% block mid-content %}
+    <h1>Assign Category</h1>
+    
+     
+        <table  id="taskarea">
+            <thead>
+                <th>Task</th>
+                <th>Category</th>
+            </thead>
+            <tbody>
+                {% for task in tasks %}
+                <tr>
+                    <td>
+                        <li>{{ task.name }}</li>
+                    </td>
+                    <td>{{ task.category }}</td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="2">No tasks available!</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <form method="POST" action="{% url 'assign_category' %}">
+                {% csrf_token %}
+                
+                <select name="task" id="task" required>
+                    <option value="">Select task</option>
+                    {% for task in tasks %}
+                    <option value="{{ task.id }}">{{ task.name }}</option>
+                    {% endfor %}
+                </select>
+                <button type="submit" class="bc">Assign Category</button>
+            </form>
+    <button  id="reminder"><a href="">Set Reminder &rarr;</a></button>
+    
+    {% endblock %}
+

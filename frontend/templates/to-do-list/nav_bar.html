@@ -1,0 +1,26 @@
+{% load static %}
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/jpg" href="{% static 'assets/images/spot-to-do_1.jpg' %}">
+        <title>spot-to-do</title>
+        <link rel="stylesheet" href="{% static 'css/main page.css' %}">
+        <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+    </head>
+    <body>
+        <nav>
+            <a href="{% url 'main_page' %}"><img src="{% static 'assets/images/spot-to-do_1.jpg' %}" alt="spot-To-Do"></a>
+            <h2>spot-to-do</h2>
+            
+            
+            <div class="cred">
+                <button class="logo"><a href="{% url 'logout' %}">Logout</a></button>
+            </div>
+        </nav>
+        {% block mid-content %}
+    {% endblock %}
+    </body>
+    </html>

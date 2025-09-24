@@ -1,0 +1,59 @@
+{% extends 'to-do-list/nav_bar.html' %}
+<!-- {% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Schedule</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body> -->
+    {% block mid-content %}
+
+    <div class="navigations">
+        <div class="first-nav">
+            <div class="vertical"></div>
+            <div class="navbox"><a href="{% url 'manage_tasks' %}">Manage Tasks</a></div>
+        </div>
+        <div class="second-nav">
+            <div class="vertical"></div>
+            <div class="navbox"><a href="{% url 'set_priorities' %}">Set Priority</a></div>
+        </div>
+        <div class="third-nav">
+            <div class="vertical"></div>
+            <div class="navbox"><a href="{% url 'assign_category' %}">Categorize task</a></div>
+        </div>
+    </div>
+
+    <h1>Your task Schedule</h1>
+
+    <table class="schedule">
+        <thead>
+            <th>Task Name</th>
+            <th>Task Description</th>
+            <th>Task Scheduled time</th>
+            <th>Set reminder</th>
+        </thead>
+        <tbody>
+            {% for task in tasks %}
+            <tr>
+                <td>{{task.name}}</td>
+                <td>{{task.description}}</td>
+                <td>{{task.reminder_date}} - {{task.reminder_time}}</td>
+                <td class="clock">
+                    <a href="{% url 'add_reminder' task.id %}">🕑</a>
+                </td>
+            </tr>
+            {% empty %}
+            <tr>
+                <td colspan="4">No tasks available!</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+   <!-- <button class="exit1"><a href="">&larr; Back</a></button>
+   <button class="home"><a href="">Home &rarr;</a></button> -->
+   {% endblock %}
+<!-- </body>
+</html> -->

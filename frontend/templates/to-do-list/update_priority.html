@@ -1,0 +1,43 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update Task Priority</title>
+    <link rel="stylesheet" href="">
+</head>
+<body>
+    <h1>Update Task Priority</h1>
+
+    <!-- Display error message if any -->
+    {% if error_message %}
+        <div style="color: red; font-weight: bold;">
+            {{ error_message }}
+        </div>
+    {% endif %}
+
+    <form method="POST">
+        {% csrf_token %}
+        <label for="task_id">Select Task:</label><br>
+        <select id="task_id" name="task_id" required>
+            {% for task in tasks %}
+            <option value="{{ task.id }}">{{ task.name }}</option>
+            {% endfor %}
+        </select><br><br>
+        
+        <label for="priority">Set Priority:</label><br>
+        <select id="priority" name="priority" required>
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+        </select><br><br>
+        
+        <button type="submit">Update Priority</button>
+    </form>
+
+    <hr>
+    <a href="{% url 'categorize_tasks' %}">Back to Categorized Tasks</a>
+</body>
+</html>

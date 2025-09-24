@@ -1,0 +1,323 @@
+/* General Styling */
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;  
+    font-family: cursive;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* display: inline-block; */
+    padding: 10px 20px;
+    background-color: #ffc2c7;
+    color: white;
+    width: 100%;
+    height: 150px;
+    box-sizing: border-box;
+}
+
+.cred button{
+    position: relative;
+ 
+    margin:5px;
+
+}
+
+nav img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    padding: 3px;
+    border: px slid ;
+    background:linear-gradient(to left,#000000,#f41f4e) ;
+    margin-left: 10px;   
+}
+
+nav h2 {
+    position:relative;
+    top:-10px;
+    left:10px;
+    font-size: 3rem;
+    margin: 0;
+    background: linear-gradient(to right,#000000,#f41f4e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: cursive;
+    
+}
+
+nav button {
+    background:linear-gradient(to left,#000000,#f41f4e) ;
+    color: white;
+    font-size: 16px;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: cursive;
+    
+}
+
+nav button:hover {
+    background:linear-gradient(135deg,#000000,#f41f4e) ;
+    color: #fdeedb;
+    transform: scale(1.05);
+    font-size: 20px;
+}
+
+/* nav a {
+    text-decoration: none;
+    color: white;
+} */
+
+/* Card Container */
+.card-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+  /* border: 1px solid black; */
+  width: 40%;
+  height: 60%;
+  /* box-shadow: 0px 0px 0px 5px rgba(0, 0, 0, 0.3); */
+  border:none;
+  position:relative;
+background-color: #ffc2c7;
+  left: 450px;
+  border-radius: 30px;
+  
+}
+
+.card {
+    background:transparent;
+    border-radius: 15px;
+    text-align: center;
+    padding-top: 15px;
+    text-decoration: none;
+    color: #121a1d;
+    width: 65%;
+    height:150px;
+    margin-top: 17px;
+    margin-left: 15%;
+    margin-bottom: 20px ;
+    transition: transform 0.3s  ease-in;
+    
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    /* box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2); */
+    transform: scale(1.1);
+    background:linear-gradient(to left,#000000,#f41f4e);
+    color:whitesmoke
+    
+}
+
+.card-icon {
+    font-size: 40px; 
+}
+
+.hi{
+    /* position: absolute;
+    left:30%; */
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;   
+}
+
+/* .visible{
+    position: absolute;
+    left:87%;
+    top:20px;
+} */
+
+.layout
+{  
+    background-color: black;
+    width:100%;
+    height:100%;
+    opacity:0.8;
+    position:absolute;
+    top:0px;
+    left:0px;
+    z-index:1;
+    display: none;
+}
+
+.container input
+{
+   display: flex;
+   flex-direction: column;
+   width:230px;
+   padding: 5px;
+   border-radius: 5px;
+   margin-top: 10px;
+   font-size: 1.1rem;
+   padding-left: 15px;
+   width:100%;
+   box-sizing: border-box;
+   margin-left: -20px;
+   border-style: none;
+   /* cursor: pointer; */
+   /* transition: all 0.3s; */
+   /* background:linear-gradient(to left,#000000,#f41f4e);   */
+}
+.logform
+{   justify-content: center;
+    align-items: center;
+    position: absolute;
+    top:27%;
+    left:37%;
+    border: 1px solid black;
+    width:400px;
+    height: 400px;
+    z-index: 2;
+    /* background-color:#d47f86; */
+    /* background-color: #b6e5d8; */
+    background-color: #f5abb1;
+    color: black;
+    display: none;
+    border-radius: 30px;
+
+}
+.signform
+{
+  justify-content: center;
+    align-items: center;
+    position: absolute;
+    top:24%;
+    left:37%;
+    border: 1px solid black;
+    width:400px;
+    height: 500px;
+    z-index: 1;
+    /* background-color:#d47f86; */
+    /* background-color: #b6e5d8; */
+    background-color: #f5abb1;
+    color: black;
+    display: none;
+    border-radius: 30px;
+
+}
+.container input{
+    font-family: cursive;
+}
+.btn{
+    font-family: cursive;   
+}
+.container{
+    margin-top: 25px;
+    margin-left: 55px;
+}
+.container label{
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: black;
+}
+.container p{
+    margin-top: -5px;
+    font-size: 18px;
+
+}
+
+.btn{
+    border: 1px solid black;
+    padding: 10px 20px;
+    margin-left: 160px;
+    margin-top: 20px;
+    background:linear-gradient(135deg,#000000,#f41f4e);
+    border-radius: 5px;
+    font-size: 1rem;
+    color: white;
+ 
+}
+.btn:hover{
+    cursor: pointer;
+    /* background:linear-gradient(135deg,#000000,#f41f4e);
+    color:whitesmoke;
+    transform:scale(1.03); */
+}
+
+.container input:focus
+{
+    background:linear-gradient(135deg,#000000,#f41f4e);
+    color:whitesmoke;
+    transform:scale(1.03);
+ 
+}
+.container input:focus::after
+{
+    background:linear-gradient(135deg,#000000,#f41f4e);
+}
+
+
+.header h2{
+   display: flex;
+   justify-content: center;
+   background:linear-gradient(to bottom,#000000,#f41f4e);
+   -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+   font-size: 30px;
+}
+.header button{
+ position: absolute;
+ top:22px;
+ left:360px;
+ font-size: 1.3rem;
+ border-radius: 10px;
+ background:linear-gradient(to bottom,#000000,#f41f4e);
+ /* background: transparent; */
+ padding: 5px 10px;
+ border: none;
+ color: #ffc2c7;
+
+}
+.header button:hover{
+    cursor: pointer;
+}
+.signform .container input{
+    width:100%;
+    box-sizing: border-box;
+    margin-left: -20px;
+    border-color:rgba(0,0,0,0.2);
+    padding-left: 10px;
+    font-size: 1.3rem;
+}
+
+.signform .container label
+{
+   margin-left: -20px;
+}
+.container a
+{
+    text-decoration: none;
+    background:linear-gradient(to bottom,#000000,#f41f4e);
+   -webkit-background-clip: text;
+   -webkit-text-fill-color: transparent;
+}
+
+.logform .container label
+{
+    margin-left: -20px;
+
+}
+.logform button{
+    position: absolute;
+    top:18px;
+    left:360px;
+    font-size: 1.3rem;
+    border-radius: 10px;
+    background-color:rgba(0, 0, 0, 0.5);
+    /* background: transparent; */
+    padding: 5px 10px;
+    border: none;
+
+}
+.cred button a{
+    text-decoration: none;
+    color: white;
+}

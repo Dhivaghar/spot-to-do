@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Django database (not used, you use MySQL)
+db.sqlite3
+
+# Django media & staticfiles (generated)
+media/
+staticfiles/
+
+# Celery runtime files
+celerybeat-schedule*
+celerybeat.pid
+
+# Environment variables
+.env
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary or backup files
+*.bak
+*.tmp
+*.swp
+
+# Node modules if using frontend JS packages
+node_modules/

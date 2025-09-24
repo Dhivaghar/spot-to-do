@@ -1,0 +1,35 @@
+{% extends 'to-do-list/nav_bar.html' %}
+<!-- {% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add reminder</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body> -->
+    {% block mid-content %}
+    <div class="top">
+        <h2>
+            Set Reminder For <span class="task_name">"{{task.name}}"</span>
+        </h2>
+        
+        <form action="" method="post" class="remainform">
+            {% csrf_token %}
+            <!-- <select name="" id="addremain">
+                <option value="">Select Task</option>
+            </select> -->
+            <label for="reminder_date">Reminder Date:</label>
+            <input type="date" name="reminder_date" required>
+            <label for="reminder_time">Reminder Time:</label>
+            <input type="time" name="reminder_time" required>
+            <button id="addremainbtn" type="submit">Set Reminder</button>
+            <!-- <input type="submit" value="Set reminder" id="addremainbtn"> -->
+        </form>
+
+        <!-- <button class="navigate"><a href="">Reminder Schedule &rarr;</a></button> -->
+    </div>
+    {% endblock %}
+<!-- </body>
+</html> -->

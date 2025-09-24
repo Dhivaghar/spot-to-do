@@ -1,0 +1,616 @@
+body{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: cursive;
+    overflow-x: hidden;
+}
+
+
+h1{
+position: absolute;
+top:250px;
+left:40%;
+/* text-align: center; */
+background: linear-gradient(to left,#000000,#f41f4e);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+/* margin-left: 100px; */
+}
+.managetask
+{
+    display: flex;
+    flex-direction: column;
+    width:40%;
+    height: 400px;
+    border: 1px solid black;
+    text-align: center;
+    margin-left: 50px;
+    padding: 10px;
+    font-size: 22px;
+    position: relative;
+    top:80px;
+    background-color:  #ffc2c7;
+    border-radius: 15px;
+    border: none;
+  /* box-shadow: 10px 10px 5px #ffc2c7; */
+}
+.managetask #arrange{
+    margin-top:-25px;
+    border:none;
+}
+
+.managetask input{
+    position:relative;
+    left:10px;
+    font-size: 19px;
+    width:90%;
+    padding: 10px;
+    box-sizing: border-box; 
+    margin-left: 20px;
+    border-radius: 5px;
+    font-family: cursive;
+    border:1px solid #ffc2c7;
+}
+
+
+.managetask textarea
+{
+    min-width: 90%;
+    max-width: 90%;
+    min-height: 30%;
+   box-sizing: border-box;
+   margin-top: 20px;
+   border:none;
+   border:1px solid black;
+   margin-left: 20px;
+   margin-bottom: 20px;
+   font-size: 19px;
+   padding-top: 10px;
+   padding-left: 10px;
+   border-radius: 5px;
+   font-family: cursive;
+   border:1px solid #ffc2c7;
+   position:relative;
+   left:10px;
+}
+input:focus
+{
+    border-color:#f41f4e;
+    outline:none;   
+}
+textarea:focus
+{
+    border-color:#f41f4e;
+    outline:none;
+
+}
+
+.managetask button{
+    
+    width: 20%;
+    position: relative;
+    left:40%;
+    top:15px;
+    height: 30px;
+    /* padding:5px 10px; */
+    font-family: cursive;
+    background:linear-gradient(to left,#000000,#f41f4e) ;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor:pointer;
+    border:none;
+
+}
+.managetask button:focus{
+    background:linear-gradient(135deg,#000000,#f41f4e);
+}
+.tasktable
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top:-250px;
+    left:350px;  
+    /* text-align: center;   */
+    font-size:19px; 
+}
+.tasktable table{
+    width:40%;
+    border-collapse: collapse;
+    margin:20px;
+   background-color:#ffc2c7 ;
+    color: black;
+    
+
+
+}
+table th,
+tbody tr td{
+    border: 1px solid black;
+    padding: 10px;  
+    text-align: center; 
+}
+td a{
+    text-decoration: none;
+    color: white;
+}
+td button{
+    font-size: 19px;
+    height: 30px;
+    width:28px;
+    border-radius: 50%;
+    background:linear-gradient(to left,#000000,#f41f4e) ;
+    border: none;
+}
+
+td #icon{
+    font-size: 25px;
+}
+
+/* Set Priorities */
+
+li form
+{
+   display: flex;
+   flex-direction: column;
+   width:40%;
+   height: 250px;
+   border: 1px solid black;
+   /* text-align: center; */
+   margin-left: 50px;
+   padding: 10px;
+   font-size: 22px;
+   position: absolute;
+   top:350px;
+   /* left:-50px; */
+   background-color:  #ffc2c7;
+   border-radius: 15px;
+   border: none;
+}
+form select
+{
+   width:90%;
+   padding: 10px;
+   font-family: cursive;
+   font-size: 19px;
+   border-radius: 15px;
+   margin: 10px;
+   margin-bottom: 20px;
+   position: relative;
+   top:20px;
+   left: 20px;
+}
+
+#setbtn{
+    width:20%;
+    height: 30px;
+    border-radius: 5px;
+    font-family: cursive;
+    background:linear-gradient(to left,#000000,#f41f4e) ;
+    color: white;
+    margin-top: 35px;
+    margin-left:250px;
+    cursor:pointer;
+    border:none;
+}
+
+#setbtn:focus{
+    background:linear-gradient(135deg,#000000,#f41f4e);
+}
+
+select:focus{
+    border-color:#f41f4e;
+    outline:none;  
+}
+
+
+
+li{
+    list-style-type: none;
+}
+
+.space{
+    width:400px;
+    text-align: center;
+}
+
+#taskarea{
+    position: absolute;
+    top:335px;
+    left:800px; 
+    border-collapse: collapse;
+    margin:20px;
+    background-color:#ffc2c7 ;
+    color: black;
+    font-size: 19px;
+    width:30%;
+}
+/* #none{
+    position:relative;
+    left:900px;
+    font-weight: bolder;
+    font-size: 20px;
+} */
+
+#reminder{
+    position: relative;
+    top:400px;
+    left:1330px;
+    width:10%;
+    padding:10px;
+    border-radius: 5px;
+    background:linear-gradient(to left,#000000,#f41f4e);
+
+    
+}
+#reminder a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-family: cursive;
+}
+
+/* Task Reminder details */
+
+.top{
+    position: relative;
+    top:60px;
+}
+
+h2{
+    text-align: center;
+}
+
+.remainform{
+    border:1px solid black;
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    box-sizing: border-box;
+    position: absolute;
+    left:480px;
+    font-size: 19px;
+    border-radius: 5px;
+    height:550px;
+    background-color: #ffc2c7;
+    padding-top: 18px;
+    padding-left:20px;
+    border:none;
+    
+}
+
+
+.remainform input{
+    /* margin:15px; */
+    padding: 10px;
+    font-size: 18px;
+    width: 85%;
+    margin-left: 20px;
+    border-radius: 5px;
+    font-family: cursive;
+    border:1px solid #ffc2c7;
+}
+.remainform #etask{
+    position:relative;
+    top:-30px;
+    margin:8px;
+    left:8px;
+    
+}
+#labil{
+    position:relative;
+    top:-20px;
+    margin-left:8px;
+}
+
+
+.remainform textarea
+{
+  
+    min-width: 89%;
+    max-width: 89%;
+    min-height: 30%;
+   box-sizing: border-box;
+   /* margin-top: 20px; */
+   border:1px solid black;
+   margin-left: 20px;
+   margin-bottom: 20px;
+   font-size: 19px;
+   /* padding-top: 10px; */
+   padding-left: 10px;
+   border-radius: 5px;
+   font-family: cursive;
+}
+.clock{
+    font-size: 30px;
+ }
+
+.remainform label{
+    padding: 10px;
+    padding-left: 17px;
+  
+}
+.remainform input:focus
+{
+    border-color:#f41f4e;
+    outline:none;   
+}
+#must{
+    transform:scale(2);
+    position:relative;
+    background-color: white;
+    color:red;
+    top:-40px;
+    left:70px;
+}
+#labelpos{
+    padding-left:25%;
+    position: relative;
+    top:-10px;
+}
+
+
+.task_name{
+    background: linear-gradient(to left,#000000,#f41f4e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#addremainbtn{
+    width:20%;
+    height:30px;
+    border-radius: 5px;
+    font-family: cursive;
+    background:linear-gradient(to left,#000000,#f41f4e) ;
+    color: white;
+    margin-top: 35px;
+    margin-left:220px;
+    cursor:pointer;
+    border: none;
+}
+#addremainbtn:focus{
+    background: linear-gradient(135deg,#000000,#f41f4e);
+}
+
+#editbtn1{
+    width:20%;
+    height:25px;
+    border-radius: 5px;
+    font-family: cursive;
+    background:linear-gradient(to left,#000000,#f41f4e) ;
+    color: white;
+    position:relative;
+    top:-10px;
+    left:37%;
+    cursor:pointer;
+    border: none;
+}
+#editbtn1 :hover{
+    transform:scale(1.5);
+    background:linear-gradient(135deg,#000000,#f41f4e); 
+}
+
+
+
+.navigate{
+    background:linear-gradient(to left,#000000,#f41f4e);
+    border-radius: 5px;
+    position: absolute;
+    left:1240px;
+    top:370px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.navigate a{
+    text-decoration: none;
+    color: white;
+    font-size: 17px;
+    font-family: cursive;
+}
+
+.exit{
+    position: relative;
+    top:20px;
+    left:100px;
+    background:linear-gradient(to left,#000000,#f41f4e); 
+    border-radius: 5px;
+    font-size: 18px;
+    padding: 10px;
+    cursor: pointer;
+}
+.exit a{
+    text-decoration: none;
+    color: white;
+}
+
+
+/* Task Schedule */
+
+.schedule
+{
+    width:50%;
+    border-collapse: collapse;
+    margin:20px;
+   background-color:#ffc2c7 ;
+    color: black;
+    position: absolute;
+    top:320px;
+    left:350px;  
+    font-size: 19px;
+}
+
+
+.exit1
+{
+    position: relative;
+    top:470px;
+    left:100px;
+    background:linear-gradient(to left,#000000,#f41f4e); 
+    border-radius: 5px;
+    font-size: 18px;
+    padding: 10px;
+    cursor: pointer;
+}
+.exit1 a
+{
+    text-decoration: none;
+    color: white; 
+}
+.home{
+    position: relative;
+    top:470px;
+    left:1270px;
+    background:linear-gradient(to left,#000000,#f41f4e); 
+    border-radius: 5px;
+    font-size: 18px;
+    padding: 10px;
+    cursor: pointer;
+}
+.home a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.category input{
+    font-size: 19px;
+    width:92%;
+    padding: 10px;
+    box-sizing: border-box; 
+    position:relative;
+    top:115px;
+    left:23px;
+    border-radius: 10px;
+    font-family: cursive;
+    border:1px solid #ffc2c7;
+}
+
+.category input:focus{
+    border-color: #f41f4e;
+    outline: none;
+}
+
+.category select{
+    position:absolute;
+    top:30px;
+}
+.category
+{ 
+    height: 260px;
+}
+#assignbtn{
+    width:20%;
+    height:30px;
+    border-radius: 5px;
+    font-family: cursive;
+    background:linear-gradient(to left,#000000,#f41f4e) ;
+    color: white;
+    position:relative;
+    top:160px;
+    left:40%;
+    cursor:pointer;
+    border: none;
+}
+
+#assignbtn:focus{
+    background: linear-gradient(135deg,#000000,#f41f4e);
+}
+
+
+/* navigation pages boxes */
+
+.vertical{
+    width: 10px;
+    height: 26px;
+    /* background: linear-gradient(to bottom,#000000,#f41f4e); */
+    background-color: #ffc2c7;
+    position:relative;
+    top:10px;
+    left:75px;
+    border-radius: 5px;
+}
+.navbox{
+    /* border:1px solid black; */
+    width:150px;
+    height:75px;
+    background-color:#ffc2c7;
+    margin:10px;
+    border-radius: 15px;
+    /* text-align: center; */
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.navigations{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+      
+}
+.first-nav{
+    position:relative;
+    top:-10px;
+}
+
+.second-nav{
+    position:relative;
+    top:-10px; 
+}
+.third-nav{
+    position:relative;
+    top:-10px;   
+}
+
+.navbox a{
+    background: linear-gradient(to left,#000000,#f41f4e);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.navbox:hover{
+    background:linear-gradient(135deg,#000000,#f41f4e) ;
+    /* background:white; */
+    transform:scale(1.2);
+
+}
+.navbox a:hover{
+    background: linear-gradient(to left,rgb(255,255,255),rgb(255,255,255));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* ...existing style.css code... */
+
+/* Responsive Edit Task Form */
+
+/* Responsive styles */
+@media (max-width: 600px) {
+    .top {
+        max-width: 98vw;
+        padding: 16px 4vw 16px 4vw;
+        margin: 20px auto;
+    }
+    .remainform {
+        gap: 12px;
+    }
+    #editbtn1 {
+        font-size: 0.95rem;
+        padding: 10px 0;
+    }
+    .remainform label,
+    .remainform input,
+    .remainform textarea,
+    .remainform select {
+        font-size: 1rem;
+    }
+}

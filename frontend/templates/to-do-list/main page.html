@@ -1,0 +1,148 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/jpg" href="{% static 'assets/images/spot-to-do_1.jpg' %}">
+    <title>spot-to-do</title>
+    <link rel="stylesheet" href="{% static 'css/main page.css' %}">
+</head>
+<body>
+   <div class="layout"></div>
+    
+    <nav>
+        <a href="{% url 'main_page' %}"><img src="{% static 'assets/images/spot-to-do_1.jpg' %}" alt="spot-To-Do"></a>
+        <h2>spot-to-do</h2>
+        
+        
+        <div class="cred">
+            {% if user.is_authenticated %}
+            <button class="logo"><a href="{% url 'logout' %}">Logout</a></button>
+            {% else %}
+            
+
+            <button onclick="log()">login</button>
+            <button type="submit" onclick="sign()">signup</button>
+
+        </div>
+        {% endif %}
+    </nav>
+    
+      <h2 class="hi">Welcome {{user.first_name}} to spot-to-do!</h2>
+    <!-- <div class="loglay"> -->
+        <div class="logform">    
+            <form action="{% url 'login_page' %}" method="POST">
+                {% csrf_token %}
+                <div class="header">
+                    <h2>Login</h2>
+                    <button onclick="cancel()">x</button>
+                </div>
+
+              <div class="container">
+                <label for="username">Email</label>
+                <input type="email" id="username" name="username" required>
+              </div>
+    
+              <div class="container">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" required>
+              </div>
+              <p>{{error}}</p>
+              <div class="container">
+                <p>Don't have an account? <a href="{% url 'signup_page' %}">Sign up here</a>.</p>
+              </div>
+            
+             <input type="submit" class="btn" value="Login">
+            
+            </form>
+        </div>
+    <!-- </div> -->
+
+    <!-- <div class="signlay"> -->
+        <div class="signform">
+            <form action="{% url 'signup_page' %}" method="POST">
+                {% csrf_token %}
+                <div class="header">
+                    <h2>Signup</h2>
+                    <button onclick="cancel()">x</button>
+                </div>
+               
+                <div class="container">
+                    <label for="firstname">Name:</label>
+                    <input type="text" id="firstname" name="firstname" required>
+                </div>
+        
+                <div class="container">
+                    <label for="username">Email:</label>
+                    <input type="email" id="username1" name="username" required>
+                </div>
+                <p>{{error}}</p>
+                
+                <div class="container">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password1" name="password" required>
+                </div>
+                
+                <div class="container">
+                    <p>Already have an account? <a href="{% url 'login_page' %}">Login here</a></p>
+                </div>
+                <input type="submit" class="btn" value="Signup">
+                
+            </form>
+        </div>
+    <!-- </div> -->
+
+    <div class="card-container">
+        <a class="card" href="{% url 'manage_tasks' %}">
+            <div class="card-icon">📝</div>
+            <h3>Create and <br> Manage Tasks</h3>
+            <!-- <p>Add, edit, and remove tasks efficiently.</p> -->
+        </a>
+        <a class="card" href="{% url 'set_priorities' %}">
+            <div class="card-icon">⭐</div>
+            <h3>Set Priorities</h3>
+            <!-- <p>Organize tasks based on importance.</p> -->
+        </a>
+        <a class="card" href="{% url 'reminders' %}">
+            <div class="card-icon">⏰</div>
+            <h3>Reminders</h3>
+            <!-- <p>Get notified for upcoming deadlines.</p> -->
+        </a>
+        <a class="card" href="{% url 'assign_category' %}">
+            <div class="card-icon">📂</div>
+            <h3>Categorize Tasks</h3>
+            <!-- <p>Sort tasks into categories for quick access.</p> -->
+        </a>
+    </div>
+
+    <script>
+        var go = document.querySelector(".layout");
+        var went =document.querySelector(".logform");
+        var gone =document.querySelector(".signform");
+        function log(){
+            go.style.display="block";
+            went.style.display="block";
+        }
+
+        function sign(){
+            go.style.display="block";
+            gone.style.display="block";  
+        }
+
+        function cancel()
+        {   
+            if(gone.style.display="block"){
+                go.style.display="none";
+                gone.style.display="none";
+            }
+            if(went.style.display="block")
+            {
+                go.style.display="none";
+                went.style.display="none"; 
+            }
+        }
+    </script>
+
+</body>
+</html>

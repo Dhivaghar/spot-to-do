@@ -1,0 +1,42 @@
+.schedule
+{
+    width:40%;
+    border-collapse: collapse;
+    margin:20px;
+   background-color:#ffc2c7 ;
+    color: black;
+    position: absolute;
+    top:220px;
+    left:450px;  
+}
+
+.exit1
+{
+    position: relative;
+    top:470px;
+    left:100px;
+    background:linear-gradient(to left,#000000,#f41f4e); 
+    border-radius: 5px;
+    font-size: 18px;
+    padding: 10px;
+    cursor: pointer;
+}
+.exit1 a
+{
+    text-decoration: none;
+    color: white; 
+}
+.home{
+    position: relative;
+    top:470px;
+    left:1270px;
+    background:linear-gradient(to left,#000000,#f41f4e); 
+    border-radius: 5px;
+    font-size: 18px;
+    padding: 10px;
+    cursor: pointer;
+}
+.home a{
+    text-decoration: none;
+    color: white;
+}
